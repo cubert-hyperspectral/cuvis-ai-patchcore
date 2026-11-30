@@ -16,7 +16,7 @@ The plugin ships one node, [`PatchCoreDetector`](#patchcoredetector): the memory
 spectra or any dense feature grid (Phase-1 fitted). The score, mask and gate nodes it shipped up to
 0.4.x are cuvis-ai built-ins; see [Moved to cuvis-ai](#moved-to-cuvis-ai).
 
-Requires `cuvis-ai-core >= 0.17.4` and `cuvis-ai-schemas >= 0.12.0` on Python 3.11 – 3.13.
+Requires `cuvis-ai-core >= 0.19.2` and `cuvis-ai-schemas >= 0.12.0` on Python 3.11 – 3.13.
 
 ## PatchCoreDetector
 
