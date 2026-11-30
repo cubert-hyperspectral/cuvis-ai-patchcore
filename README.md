@@ -117,7 +117,7 @@ For a frozen, reproducible install, pin a release tag instead:
 ```yaml
 name: patchcore
 repo: "https://github.com/cubert-hyperspectral/cuvis-ai-patchcore.git"
-tag: "v0.5.0"
+tag: "v0.4.0"
 package_name: cuvis-ai-patchcore
 capabilities:
   - class_name: cuvis_ai_patchcore.node.patchcore.PatchCoreDetector
