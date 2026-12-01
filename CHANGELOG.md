@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## 0.5.0 - 2026-12-01
 
 ### Removed
 - Removed the fourteen score, mask and gate nodes (`ScoreRangeNormalizer`, `ScoreMapFusion`,
