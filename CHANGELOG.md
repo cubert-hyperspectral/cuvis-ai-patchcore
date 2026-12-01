@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.1 - 2026-12-01
+
+### Fixed
+- The six walnut weight rows give their licence as `Research use only` (no licence file) instead of
+  `Apache-2.0` with the repository's `LICENSE`. Every `.pt` holds the SteerViT checkpoint
+  `steervit_dinov2_base.pth`, which its authors mark for research use only, and CuvisNEXT shows a
+  row's licence string as it is. The string is the one cuvis-ai's steervit manifest gives that
+  checkpoint.
+
 ## 0.5.0 - 2026-12-01
 
 ### Removed

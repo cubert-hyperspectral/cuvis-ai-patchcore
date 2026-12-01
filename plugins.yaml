@@ -53,8 +53,7 @@ weights:
   - {path: walnut_best_refit/walnut_best_refit.yaml, size_bytes: 8830, sha256: 9df82c67c688770ccb21258866b53ce38f780a7007e261ceb28b4e785788372f}
   - {path: weights/rgb_v2_ema.pth, size_bytes: 143694121, sha256: 9e6dcf4d1ac6d86e8520935e217145b904a702d66f6b4c161890234544fdebf8}
   - {path: weights/cir_v2_ema.pth, size_bytes: 143694121, sha256: 018d7714ef61219dc88bdf5507135cd8fc8034d55a0a84d38cece151005e0929}
-  license: Apache-2.0
-  license_file: LICENSE
+  license: Research use only
   description: Walnut foreign-object pipeline with the 1 October refit banks and the robust mask, the first choice at the production stand.
 - name: walnut_best_original
   display_name: Walnut foreign objects, original
@@ -70,8 +69,7 @@ weights:
   - {path: walnut_best_original/walnut_best_original.yaml, size_bytes: 8834, sha256: 9c1c2c7de1738327d86f8893e70f579f3ae8e4f1d4f2c88e2187280c40fe2a54}
   - {path: weights/rgb_v2_ema.pth, size_bytes: 143694121, sha256: 9e6dcf4d1ac6d86e8520935e217145b904a702d66f6b4c161890234544fdebf8}
   - {path: weights/cir_v2_ema.pth, size_bytes: 143694121, sha256: 018d7714ef61219dc88bdf5507135cd8fc8034d55a0a84d38cece151005e0929}
-  license: Apache-2.0
-  license_file: LICENSE
+  license: Research use only
   description: Walnut foreign-object pipeline with the original banks and the robust mask, for lighting other than the production stand.
 - name: walnut_best_refit_cut
   display_name: Walnut foreign objects, refit, cut mask
@@ -87,8 +85,7 @@ weights:
   - {path: walnut_best_refit_cut/walnut_best_refit_cut.yaml, size_bytes: 10654, sha256: a3239920f97b8caedcca4d2840ecfa70e2ee1372f7eefe41b3c8d6730417c94c}
   - {path: weights/rgb_v2_ema.pth, size_bytes: 143694121, sha256: 9e6dcf4d1ac6d86e8520935e217145b904a702d66f6b4c161890234544fdebf8}
   - {path: weights/cir_v2_ema.pth, size_bytes: 143694121, sha256: 018d7714ef61219dc88bdf5507135cd8fc8034d55a0a84d38cece151005e0929}
-  license: Apache-2.0
-  license_file: LICENSE
+  license: Research use only
   description: The refit walnut pipeline with the mask cut to the objects of the frame, for a tighter display at a small cost per frame.
 - name: walnut_best_original_cut
   display_name: Walnut foreign objects, original, cut mask
@@ -104,8 +101,7 @@ weights:
   - {path: walnut_best_original_cut/walnut_best_original_cut.yaml, size_bytes: 10656, sha256: ccb98a65ee406c65835ec419dd14e20ba42e97552f9cacce811f65545a8b74da}
   - {path: weights/rgb_v2_ema.pth, size_bytes: 143694121, sha256: 9e6dcf4d1ac6d86e8520935e217145b904a702d66f6b4c161890234544fdebf8}
   - {path: weights/cir_v2_ema.pth, size_bytes: 143694121, sha256: 018d7714ef61219dc88bdf5507135cd8fc8034d55a0a84d38cece151005e0929}
-  license: Apache-2.0
-  license_file: LICENSE
+  license: Research use only
   description: The original walnut pipeline with the mask cut to the objects of the frame, for a tighter display at a small cost per frame.
 - name: walnut_best_refit_shellaware
   display_name: Walnut foreign objects, refit, shell-aware
@@ -121,8 +117,7 @@ weights:
   - {path: walnut_best_refit_shellaware/walnut_best_refit_shellaware.yaml, size_bytes: 9037, sha256: 9fe7c9cb39d3afa152204f9978ff05c0cb94cf0efc2dee7db7330be2f4b8fb15}
   - {path: weights/rgb_v2_ema.pth, size_bytes: 143694121, sha256: 9e6dcf4d1ac6d86e8520935e217145b904a702d66f6b4c161890234544fdebf8}
   - {path: weights/cir_v2_ema.pth, size_bytes: 143694121, sha256: 018d7714ef61219dc88bdf5507135cd8fc8034d55a0a84d38cece151005e0929}
-  license: Apache-2.0
-  license_file: LICENSE
+  license: Research use only
   description: The refit walnut pipeline with the foreign-object map damped on the segmented shells, for stands where real shells next to a foreign object light up.
 - name: walnut_best_original_shellaware
   display_name: Walnut foreign objects, original, shell-aware
@@ -138,6 +133,5 @@ weights:
   - {path: walnut_best_original_shellaware/walnut_best_original_shellaware.yaml, size_bytes: 9013, sha256: d2224fe10f5988e12a7d4f696309a9925c7c96daf83db912b7b04010480e97fd}
   - {path: weights/rgb_v2_ema.pth, size_bytes: 143694121, sha256: 9e6dcf4d1ac6d86e8520935e217145b904a702d66f6b4c161890234544fdebf8}
   - {path: weights/cir_v2_ema.pth, size_bytes: 143694121, sha256: 018d7714ef61219dc88bdf5507135cd8fc8034d55a0a84d38cece151005e0929}
-  license: Apache-2.0
-  license_file: LICENSE
+  license: Research use only
   description: The original walnut pipeline with the foreign-object map damped on the segmented shells, for stands where real shells next to a foreign object light up.

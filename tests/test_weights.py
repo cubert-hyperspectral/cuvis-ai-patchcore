@@ -42,3 +42,11 @@ def test_rows_share_the_published_repo_and_revision():
 def test_rows_point_at_the_published_repository_name():
     assert _WALNUT_REPO == "cubert-gmbh/Industrial_Foreign_Object_Detection_Walnuts"
     assert re.fullmatch(r"[0-9a-f]{40}", _WALNUT_REVISION)
+
+
+def test_rows_carry_the_research_only_licence_of_the_steervit_checkpoint_inside():
+    # Every walnut .pt holds steervit_dinov2_base.pth, which the SteerViT authors mark for
+    # research use only; the row's licence is what CuvisNEXT shows, so it must say so.
+    for row in WEIGHTS:
+        assert row.license == "Research use only", row.name
+        assert row.license_file is None, row.name
