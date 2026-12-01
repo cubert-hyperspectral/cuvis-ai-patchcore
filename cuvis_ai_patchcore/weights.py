@@ -11,6 +11,10 @@ per pipeline with its yaml and the two shell-segmentation weight files as aux fi
 ``download-model download <name>`` fetches a runnable folder. The detector of every pipeline is
 ``PatchCoreDetector``; the SteerViT features and the RF-DETR shell segmentation come from the
 steervit and rfdetr plugins named in the yaml.
+
+Every ``.pt`` holds the SteerViT checkpoint ``steervit_dinov2_base.pth``, which its authors mark
+for research use only, so the rows carry that licence (the string the steervit manifest uses for
+that checkpoint) and the repository stays gated.
 """
 
 from __future__ import annotations
@@ -65,8 +69,8 @@ def _walnut_pipeline(
             AuxFile(path=f"{name}/{name}.yaml", size_bytes=yaml_size_bytes, sha256=yaml_sha256),
             *_SHELL_AUX_FILES,
         ],
-        license="Apache-2.0",
-        license_file="LICENSE",
+        license="Research use only",
+        license_file=None,
         description=description,
     )
 
